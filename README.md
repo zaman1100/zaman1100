@@ -9,7 +9,7 @@ I build modern, scalable, and high-performance websites using WordPress and mode
 
 ## 🚀 About Me
 
-- 💼 WordPress Developer with **2+ years experience**
+- 💼 WordPress Developer with **4+ years experience**
 - 🧩 Specialized in **custom WordPress development**
 - 🎨 Build **pixel-perfect responsive websites from Figma**
 - ⚡ Experienced with **Elementor, ACF, WooCommerce**

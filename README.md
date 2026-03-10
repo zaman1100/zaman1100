@@ -43,30 +43,6 @@ Git • GitHub • XAMPP • cPanel • DNS • SSL
 
 ---
 
-## 💼 Projects
-
-### 🌐 CMC Consulting Website
-Custom WordPress website built with Elementor and ACF.  
-Pixel-perfect and fully responsive based on Figma design.
-
-### 🥍 Matt Lacrosse Website
-Custom WordPress development with Elementor.  
-Fully responsive and optimized for performance.
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight"/>
-</p>
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=tokyonight"/>
-</p>
-
----
-
 ## 📫 Connect With Me
 
 - 🌐 Portfolio: coming soon

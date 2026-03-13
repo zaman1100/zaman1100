@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Haidar Zaman</h1>
-<h3 align="center">💻 WordPress Developer | Web Developer</h3>
+<h3 align="center">💻 Web Developer</h3>
 
 <p align="center">
 I build modern, scalable, and high-performance websites using WordPress and modern web technologies.

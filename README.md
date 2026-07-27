@@ -1,101 +1,110 @@
 <h1 align="center">Hi 👋, I'm Haidar Zaman</h1>
 
-<h3 align="center">
-🚀 WordPress Developer | PHP Developer | Frontend Enthusiast
-</h3>
+<h3 align="center">💻 WordPress Developer | Web Developer</h3>
 
 <p align="center">
-Building fast, scalable, and pixel-perfect websites with WordPress and modern web technologies.
-</p>
-
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+Building modern, responsive, and high-performance websites with WordPress and modern web technologies.
 </p>
 
 ---
 
-# 👨‍💻 About Me
+## 👨‍💻 About Me
 
-💼 **4+ years** of professional web development experience
-
-⚡ Specialized in **Custom WordPress Development**
-
-🎨 Convert **Figma/XD/PSD designs into pixel-perfect websites**
-
-🛒 Build powerful **WooCommerce** stores & custom functionality
-
-🔧 Experienced with **Elementor, ACF, PHP, JavaScript & MySQL**
-
-📱 Passionate about creating **responsive, fast, and SEO-friendly websites**
-
-🌱 Always learning new technologies and best development practices
+- 💼 **4+ Years** of Professional Experience in Web Development
+- 🧩 Specialized in **Custom WordPress Development**
+- 🎨 Convert **Figma Designs into Pixel-Perfect Responsive Websites**
+- 🛒 Build & Customize **WooCommerce Stores**
+- ⚡ Experienced with **Elementor, ACF, PHP, JavaScript & MySQL**
+- 🌍 Passionate about creating **clean, scalable, and user-friendly web solutions**
+- 🚀 Always focused on improving performance, usability, and code quality
 
 ---
 
-# 🛠️ Tech Stack
+# 🚀 Tech Stack
 
-### 🎨 Frontend
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,tailwind,bootstrap" />
-</p>
-
-### ⚙️ Backend
-<p>
-<img src="https://skillicons.dev/icons?i=php,laravel,mysql" />
-</p>
-
-### 🖥 CMS & Platforms
-
-- WordPress
-- Elementor
-- Advanced Custom Fields (ACF)
-- WooCommerce
-- Shopify
-- Webflow
-- Wix
-- GoHighLevel (GHL)
-- Avada
-
-### 🧰 Tools
+## 🎨 Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
-</p>
-
-Git • GitHub • XAMPP • cPanel • DNS • SSL
-
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
-
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40"/> HTML5
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40"/> CSS3
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40"/> JavaScript
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="40"/> Tailwind CSS
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="40"/> Bootstrap
 </p>
 
 ---
 
-# 🤝 Connect With Me
+## ⚙️ Backend
+
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="40"/> PHP
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" width="40"/> Laravel
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40"/> MySQL
+</p>
+
+---
+
+## 🌐 CMS & Platforms
+
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg" width="40"/> WordPress
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/shopify/7AB55C" width="40"/> Shopify
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/webflow/4353FF" width="40"/> Webflow
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/wix/000000" width="40"/> Wix
+</p>
+
+- 🧱 **Elementor**
+- 🗂️ **Advanced Custom Fields (ACF)**
+- 🛒 **WooCommerce**
+- ⚡ **GoHighLevel (GHL)**
+- 🎨 **Avada**
+
+---
+
+## 🛠️ Tools & Services
+
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40"/> Git
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40"/> GitHub
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40"/> VS Code
+</p>
+
+- 🖥️ **XAMPP**
+- 🌐 **cPanel**
+- 🔗 **DNS Management**
+- 🔒 **SSL Configuration**
+
+---
+
+# 📌 What I Do
+
+- 🌐 Custom WordPress Websites
+- 🎨 Figma to WordPress Development
+- 🧩 Custom Themes & Plugins
+- 🛒 WooCommerce Development
+- ⚡ Website Optimization & Performance Improvements
+- 📱 Responsive Web Design
+- 🔧 Website Maintenance & Troubleshooting
+
+---
+
+# 📫 Connect With Me
 
 📧 **Email:** aajiz411@gmail.com
 
-🌐 **Portfolio:** Coming Soon
-
-💼 **LinkedIn:** *Add your profile*
-
 ---
 
-<div align="center">
-
-### ⭐ "Turning ideas into fast, scalable, and beautiful web experiences."
-
-</div>
+<p align="center">
+⭐ <b>Building high-quality websites and solving real-world problems with clean, scalable code.</b>
+</p>

@@ -161,5 +161,4 @@
 <br><br>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:6D28D9,100:09090F&height=110&section=footer&animation=twinkling" width="100%" alt="Footer Wave" />
-
 </div>
